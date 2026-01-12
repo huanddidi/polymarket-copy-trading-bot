@@ -13,8 +13,8 @@ const TRADE_MULTIPLIER = ENV.TRADE_MULTIPLIER;
 const COPY_PERCENTAGE = ENV.COPY_PERCENTAGE;
 
 // Polymarket minimum order sizes
-const MIN_ORDER_SIZE_USD = 1.0; // Minimum order size in USD for BUY orders
-const MIN_ORDER_SIZE_TOKENS = 1.0; // Minimum order size in tokens for SELL/MERGE orders
+const MIN_ORDER_SIZE_USD = 0.01; // Minimum order size in USD for BUY orders
+const MIN_ORDER_SIZE_TOKENS = 0.01; // Minimum order size in tokens for SELL/MERGE orders
 
 const extractOrderError = (response: unknown): string | undefined => {
     if (!response) {
