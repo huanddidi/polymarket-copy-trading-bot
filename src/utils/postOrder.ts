@@ -216,6 +216,7 @@ const postOrder = async (
             Logger.info(`Best ask: ${minPriceAsk.size} @ $${minPriceAsk.price}`);
             if (parseFloat(minPriceAsk.price) - 0.1 > trade.price) {
                 Logger.warning('Price slippage too high - skipping trade');
+                Logger.warning(`slippage: $${(parseFloat(minPriceAsk.price) - trade.price).toFixed(2)}`);
                 await UserActivity.updateOne({ _id: trade._id }, { bot: true });
                 break;
             }
